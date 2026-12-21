@@ -92,4 +92,8 @@ Under the hood:
 - `npm run lint` — ESLint (Prettier integrated)
 - `npm run docs` — typedoc (docs build used in the API docs link above)
 
+---
+
 Built for you with ❤️ on Bali! Find more great tools & templates on [my GitHub Profile](https://github.com/karmaniverous).
+
+Need a team that builds like this? [John Galt Services](https://johngalt.id) gets it done fast, right, and for less than you'd expect.
